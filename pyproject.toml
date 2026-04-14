@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-script-orchestrator"
+version = "0.1.0"
+description = "A CLI-based workflow manager to orchestrate, sequence, and visualize local development scripts with dependency handling and logging."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "click", "pyyaml", "rich", "pathlib"]
+dependencies = ["__future__", "pyyaml", "rich"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-script-orchestrator"
